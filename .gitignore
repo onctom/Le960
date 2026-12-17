@@ -1,0 +1,27 @@
+# CMake and IDE build trees
+build/
+build-*/
+cmake-build-*/
+out/
+
+# Generated IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.xcuserstate
+xcuserdata/
+
+# Platform noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local render output
+*.log
+preview.png
+
+# Crash dumps
+*.dmp
+*.stackdump
